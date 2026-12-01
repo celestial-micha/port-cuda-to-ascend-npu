@@ -122,6 +122,8 @@ Deliver each PR's proposed title and body in its own Markdown file for user revi
 - Commits: list the commits in order and let the user open each commit's diff.
 - Files changed: use a compact file tree on the left and show the full PR diff against the target base on the right in a single column, with `-` for removals and `+` for additions.
 
+Use [the local PR review example](../examples/pr-review.html) as the visual reference for the header and file tree, and populate the preview from the current PR’s draft, commits, and diff.
+
 Keep the review files outside the PR diff unless requested. Once the user approves the version shown, push the branch and create or update the PR. If the draft or commits change before publication, refresh the preview for approval.
 
 Before finishing, ask:
